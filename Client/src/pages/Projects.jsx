@@ -46,7 +46,7 @@ function Projects() {
   const fetchUsers = async () => {
     try {
       const res = await getUsers();
-      setUsers(res.data);
+      setUsers(res);
     } catch (err) {
       console.error(err);
     }

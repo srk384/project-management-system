@@ -239,7 +239,6 @@ function Tasks() {
               </option>
             ))}
           </select>
-{console.log(users)}
           <button
             type="submit"
             className={`${
